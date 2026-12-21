@@ -1,0 +1,3033 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:08:04+08:00",
+  "mode": "trending",
+  "weights_version": "2026-09-12",
+  "counts": {
+    "candidates": 107,
+    "after_filter": 102,
+    "selected": 10,
+    "target": 10
+  },
+  "selection": {
+    "stopped_reason": "target_reached",
+    "floor": 35.0
+  },
+  "sources": {
+    "ok": [
+      "daily",
+      "weekly",
+      "lang:python",
+      "lang:typescript",
+      "lang:javascript",
+      "lang:go",
+      "lang:rust",
+      "lang:java"
+    ],
+    "failed": []
+  },
+  "llm": {
+    "ok": false,
+    "provider": "zhipu-alt-model",
+    "model": "glm-4.7-flash",
+    "calls": 4,
+    "degraded_reason": "zhipu: HTTP 400: code=1301 message=系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。; zhipu-alt-model: HTTP 429: code=1305 message=该模型当前访问量过大，请您稍后再试（官方说明：该模型当前访问量过大（平台级过载），稍后再试）",
+    "tokens": {
+      "in": 0,
+      "out": 0
+    },
+    "demo": false,
+    "notes": []
+  },
+  "email": {
+    "ok": false,
+    "attempted_at": null
+  },
+  "degraded": [
+    "AI 分析不可用（zhipu: HTTP 400: code=1301 message=系统检测到输入或生成内容可能包含不安全或敏感内容，请您避免输入易产生敏感内容的提示语，感谢您的配合。; zhipu-alt-model: HTTP 429: code=1305 message=该模型当前访问量过大，请您稍后再试（官方说明：该模型当前访问量过大（平台级过载），稍后再试）），本次为纯数据日报"
+  ],
+  "summary": {},
+  "selected": [
+    {
+      "rank": 1,
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 3021,
+      "stars_today": 511,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 511.0,
+      "forks": 549,
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "created_at": "2026-05-23T06:52:21Z",
+      "pushed_at": "2026-12-20T22:42:41Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "open_issues": 56,
+      "has_manifest": true,
+      "manifests_found": [
+        "package.json"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-18T23:43:48Z",
+      "markup_ratio": 0.0,
+      "group": "security",
+      "category": "security",
+      "software_score": 1.0,
+      "software_status": "keep",
+      "trend_score": 82.5,
+      "score_breakdown": {
+        "velocity": {
+          "value": 511.0,
+          "source": "trending",
+          "norm": 0.7791,
+          "weight": 0.4,
+          "contribution": 31.17
+        },
+        "scale": {
+          "value": 3021,
+          "norm": 0.6565,
+          "weight": 0.2,
+          "contribution": 13.13
+        },
+        "rank": {
+          "value": 4,
+          "norm": 0.88,
+          "weight": 0.15,
+          "contribution": 13.2
+        },
+        "freshness": {
+          "days_since_first_seen": 0,
+          "norm": 1.0,
+          "weight": 0.15,
+          "contribution": 15.0
+        },
+        "source": {
+          "value": [
+            "daily",
+            "lang:typescript"
+          ],
+          "weight": 0.1,
+          "norm": 1.0,
+          "contribution": 10.0
+        }
+      },
+      "adjusted_score": 82.5,
+      "penalties": {},
+      "sources": [
+        "daily",
+        "lang:typescript"
+      ],
+      "source_ranks": {
+        "daily": 12,
+        "lang:typescript": 4
+      },
+      "best_rank": 4,
+      "first_seen": "2026-12-21",
+      "days_since_first_seen": 0,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 2,
+      "full_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 131600,
+      "stars_today": 659,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 659.0,
+      "forks": 14819,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "created_at": "2026-04-09T21:40:26Z",
+      "pushed_at": "2026-12-20T16:29:12Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "open_issues": 70,
+      "has_manifest": true,
+      "manifests_found": [
+        "Makefile",
+        "package.json",
+        "pyproject.toml"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-19T11:54:23Z",
+      "markup_ratio": 0.0,
+      "group": "ai",
+      "category": "ai-app",
+      "software_score": 1.0,
+      "software_status": "keep",
+      "trend_score": 80.35,
+      "score_breakdown": {
+        "velocity": {
+          "value": 659.0,
+          "source": "trending",
+          "norm": 0.8109,
+          "weight": 0.4,
+          "contribution": 32.43
+        },
+        "scale": {
+          "value": 131600,
+          "norm": 0.9657,
+          "weight": 0.2,
+          "contribution": 19.31
+        },
+        "rank": {
+          "value": 5,
+          "norm": 0.84,
+          "weight": 0.15,
+          "contribution": 12.6
+        },
+        "freshness": {
+          "days_since_first_seen": 60,
+          "norm": 0.4,
+          "weight": 0.15,
+          "contribution": 6.0
+        },
+        "source": {
+          "value": [
+            "daily",
+            "lang:python"
+          ],
+          "weight": 0.1,
+          "norm": 1.0,
+          "contribution": 10.0
+        }
+      },
+      "adjusted_score": 80.35,
+      "penalties": {},
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "source_ranks": {
+        "daily": 14,
+        "lang:python": 5
+      },
+      "best_rank": 5,
+      "first_seen": "2026-10-22",
+      "days_since_first_seen": 60,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 3,
+      "full_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 52832,
+      "stars_today": 613,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 613.0,
+      "forks": 7648,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "created_at": "2026-01-14T17:48:09Z",
+      "pushed_at": "2026-12-20T21:30:14Z",
+      "license": "MIT",
+      "archived": false,
+      "open_issues": 13,
+      "has_manifest": true,
+      "manifests_found": [
+        "package.json"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-20T16:46:12Z",
+      "markup_ratio": 0.0,
+      "group": "ai",
+      "category": "ai-agent",
+      "software_score": 0.75,
+      "software_status": "keep",
+      "trend_score": 80.29,
+      "score_breakdown": {
+        "velocity": {
+          "value": 613.0,
+          "source": "trending",
+          "norm": 0.8018,
+          "weight": 0.4,
+          "contribution": 32.07
+        },
+        "scale": {
+          "value": 52832,
+          "norm": 0.8909,
+          "weight": 0.2,
+          "contribution": 17.82
+        },
+        "rank": {
+          "value": 2,
+          "norm": 0.96,
+          "weight": 0.15,
+          "contribution": 14.4
+        },
+        "freshness": {
+          "days_since_first_seen": 12,
+          "norm": 0.4,
+          "weight": 0.15,
+          "contribution": 6.0
+        },
+        "source": {
+          "value": [
+            "daily",
+            "lang:python"
+          ],
+          "weight": 0.1,
+          "norm": 1.0,
+          "contribution": 10.0
+        }
+      },
+      "adjusted_score": 80.29,
+      "penalties": {},
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "source_ranks": {
+        "daily": 7,
+        "lang:python": 2
+      },
+      "best_rank": 2,
+      "first_seen": "2026-12-09",
+      "days_since_first_seen": 12,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 4,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline…",
+      "stars": 21352,
+      "stars_today": null,
+      "stars_this_week": 10070,
+      "stars_today_source": "history_delta",
+      "velocity_value": 908.0,
+      "forks": 2145,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-10-11T04:00:54Z",
+      "pushed_at": "2026-12-20T03:48:20Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "open_issues": 33,
+      "has_manifest": true,
+      "manifests_found": [
+        "Cargo.toml"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-20T03:45:34Z",
+      "markup_ratio": 0.0,
+      "group": "dev-tools",
+      "category": "cli",
+      "software_score": 0.75,
+      "software_status": "keep",
+      "trend_score": 76.57,
+      "score_breakdown": {
+        "velocity": {
+          "value": 908.0,
+          "source": "history_delta",
+          "norm": 0.8508,
+          "weight": 0.4,
+          "contribution": 34.03
+        },
+        "scale": {
+          "value": 21352,
+          "norm": 0.8167,
+          "weight": 0.2,
+          "contribution": 16.33
+        },
+        "rank": {
+          "value": 4,
+          "norm": 0.88,
+          "weight": 0.15,
+          "contribution": 13.2
+        },
+        "freshness": {
+          "days_since_first_seen": 8,
+          "norm": 0.4,
+          "weight": 0.15,
+          "contribution": 6.0
+        },
+        "source": {
+          "value": [
+            "weekly"
+          ],
+          "weight": 0.1,
+          "norm": 0.7,
+          "contribution": 7.0
+        }
+      },
+      "adjusted_score": 76.57,
+      "penalties": {},
+      "sources": [
+        "weekly"
+      ],
+      "source_ranks": {
+        "weekly": 4
+      },
+      "best_rank": 4,
+      "first_seen": "2026-12-13",
+      "days_since_first_seen": 8,
+      "trending_streak_days": 8,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 5,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 6456,
+      "stars_today": 277,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 277.0,
+      "forks": 664,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2025-12-23T14:04:45Z",
+      "pushed_at": "2026-12-20T21:58:57Z",
+      "license": "MIT",
+      "archived": false,
+      "open_issues": 17,
+      "has_manifest": true,
+      "manifests_found": [
+        "pyproject.toml"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-11-29T15:36:34Z",
+      "markup_ratio": 0.0,
+      "group": "dev-tools",
+      "category": "cli",
+      "software_score": 0.75,
+      "software_status": "keep",
+      "trend_score": 77.39,
+      "score_breakdown": {
+        "velocity": {
+          "value": 277.0,
+          "source": "trending",
+          "norm": 0.7029,
+          "weight": 0.4,
+          "contribution": 28.11
+        },
+        "scale": {
+          "value": 6456,
+          "norm": 0.7187,
+          "weight": 0.2,
+          "contribution": 14.37
+        },
+        "rank": {
+          "value": 7,
+          "norm": 0.76,
+          "weight": 0.15,
+          "contribution": 11.4
+        },
+        "freshness": {
+          "days_since_first_seen": 0,
+          "norm": 1.0,
+          "weight": 0.15,
+          "contribution": 15.0
+        },
+        "source": {
+          "value": [
+            "lang:python"
+          ],
+          "weight": 0.1,
+          "norm": 0.85,
+          "contribution": 8.5
+        }
+      },
+      "adjusted_score": 74.39,
+      "penalties": {
+        "language": 3.0
+      },
+      "sources": [
+        "lang:python"
+      ],
+      "source_ranks": {
+        "lang:python": 7
+      },
+      "best_rank": 7,
+      "first_seen": "2026-12-21",
+      "days_since_first_seen": 0,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 6,
+      "full_name": "DayuanJiang/PecoFence",
+      "url": "https://github.com/DayuanJiang/PecoFence",
+      "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
+      "stars": 1685,
+      "stars_today": 103,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 103.0,
+      "forks": 114,
+      "language": "Rust",
+      "topics": [
+        "desktop",
+        "desktop-organizer",
+        "direct2d",
+        "fences",
+        "productivity",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "created_at": "2026-09-13T07:50:55Z",
+      "pushed_at": "2026-12-09T12:47:53Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "open_issues": 49,
+      "has_manifest": true,
+      "manifests_found": [
+        "Cargo.toml"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-09T13:03:14Z",
+      "markup_ratio": 0.0,
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_score": 1.0,
+      "software_status": "keep",
+      "trend_score": 69.68,
+      "score_breakdown": {
+        "velocity": {
+          "value": 103.0,
+          "source": "trending",
+          "norm": 0.5801,
+          "weight": 0.4,
+          "contribution": 23.2
+        },
+        "scale": {
+          "value": 1685,
+          "norm": 0.6087,
+          "weight": 0.2,
+          "contribution": 12.17
+        },
+        "rank": {
+          "value": 8,
+          "norm": 0.72,
+          "weight": 0.15,
+          "contribution": 10.8
+        },
+        "freshness": {
+          "days_since_first_seen": 0,
+          "norm": 1.0,
+          "weight": 0.15,
+          "contribution": 15.0
+        },
+        "source": {
+          "value": [
+            "lang:rust"
+          ],
+          "weight": 0.1,
+          "norm": 0.85,
+          "contribution": 8.5
+        }
+      },
+      "adjusted_score": 69.68,
+      "penalties": {},
+      "sources": [
+        "lang:rust"
+      ],
+      "source_ranks": {
+        "lang:rust": 8
+      },
+      "best_rank": 8,
+      "first_seen": "2026-12-21",
+      "days_since_first_seen": 0,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 7,
+      "full_name": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "stars": 175218,
+      "stars_today": 13,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 13.0,
+      "forks": 78682,
+      "language": "JavaScript",
+      "topics": [
+        "bootstrap",
+        "css",
+        "css-framework",
+        "html",
+        "javascript",
+        "sass",
+        "scss"
+      ],
+      "created_at": "2011-07-29T21:19:00Z",
+      "pushed_at": "2026-12-20T12:30:15Z",
+      "license": "MIT",
+      "archived": false,
+      "open_issues": 335,
+      "has_manifest": true,
+      "manifests_found": [
+        "composer.json",
+        "package.json"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-11-23T22:00:36Z",
+      "markup_ratio": 0.0,
+      "group": "web",
+      "category": "web-frontend",
+      "software_score": 0.75,
+      "software_status": "keep",
+      "trend_score": 69.67,
+      "score_breakdown": {
+        "velocity": {
+          "value": 13.0,
+          "source": "trending",
+          "norm": 0.3296,
+          "weight": 0.4,
+          "contribution": 13.18
+        },
+        "scale": {
+          "value": 175218,
+          "norm": 0.9892,
+          "weight": 0.2,
+          "contribution": 19.78
+        },
+        "rank": {
+          "value": 4,
+          "norm": 0.88,
+          "weight": 0.15,
+          "contribution": 13.2
+        },
+        "freshness": {
+          "days_since_first_seen": 0,
+          "norm": 1.0,
+          "weight": 0.15,
+          "contribution": 15.0
+        },
+        "source": {
+          "value": [
+            "lang:javascript"
+          ],
+          "weight": 0.1,
+          "norm": 0.85,
+          "contribution": 8.5
+        }
+      },
+      "adjusted_score": 69.67,
+      "penalties": {},
+      "sources": [
+        "lang:javascript"
+      ],
+      "source_ranks": {
+        "lang:javascript": 4
+      },
+      "best_rank": 4,
+      "first_seen": "2026-12-21",
+      "days_since_first_seen": 0,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 8,
+      "full_name": "oven-sh/bun",
+      "url": "https://github.com/oven-sh/bun",
+      "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "stars": 97470,
+      "stars_today": 59,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 59.0,
+      "forks": 5259,
+      "language": "Rust",
+      "topics": [
+        "bun",
+        "bundler",
+        "javascript",
+        "javascriptcore",
+        "jsx",
+        "nodejs",
+        "npm",
+        "react",
+        "rust",
+        "rust-lang",
+        "transpiler",
+        "typescript"
+      ],
+      "created_at": "2021-04-14T00:48:17Z",
+      "pushed_at": "2026-12-21T02:05:03Z",
+      "license": null,
+      "archived": false,
+      "open_issues": 4283,
+      "has_manifest": true,
+      "manifests_found": [
+        "Cargo.toml",
+        "package.json"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-18T22:02:22Z",
+      "markup_ratio": 0.0,
+      "group": "web",
+      "category": "web-frontend",
+      "software_score": 0.65,
+      "software_status": "keep",
+      "trend_score": 66.98,
+      "score_breakdown": {
+        "velocity": {
+          "value": 59.0,
+          "source": "trending",
+          "norm": 0.5114,
+          "weight": 0.4,
+          "contribution": 20.45
+        },
+        "scale": {
+          "value": 97470,
+          "norm": 0.9411,
+          "weight": 0.2,
+          "contribution": 18.82
+        },
+        "rank": {
+          "value": 4,
+          "norm": 0.88,
+          "weight": 0.15,
+          "contribution": 13.2
+        },
+        "freshness": {
+          "days_since_first_seen": 44,
+          "norm": 0.4,
+          "weight": 0.15,
+          "contribution": 6.0
+        },
+        "source": {
+          "value": [
+            "lang:rust"
+          ],
+          "weight": 0.1,
+          "norm": 0.85,
+          "contribution": 8.5
+        }
+      },
+      "adjusted_score": 66.98,
+      "penalties": {},
+      "sources": [
+        "lang:rust"
+      ],
+      "source_ranks": {
+        "lang:rust": 4
+      },
+      "best_rank": 4,
+      "first_seen": "2026-11-07",
+      "days_since_first_seen": 44,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 9,
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 123014,
+      "stars_today": 682,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 682.0,
+      "forks": 7982,
+      "language": "TypeScript",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "created_at": "2022-02-03T15:56:27Z",
+      "pushed_at": "2026-12-21T02:04:13Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "open_issues": 654,
+      "has_manifest": true,
+      "manifests_found": [
+        "package.json"
+      ],
+      "has_release": true,
+      "latest_release_at": "2026-12-18T14:12:14Z",
+      "markup_ratio": 0.0,
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_score": 0.75,
+      "software_status": "keep",
+      "trend_score": 81.61,
+      "score_breakdown": {
+        "velocity": {
+          "value": 682.0,
+          "source": "trending",
+          "norm": 0.8151,
+          "weight": 0.4,
+          "contribution": 32.61
+        },
+        "scale": {
+          "value": 123014,
+          "norm": 0.9602,
+          "weight": 0.2,
+          "contribution": 19.2
+        },
+        "rank": {
+          "value": 3,
+          "norm": 0.92,
+          "weight": 0.15,
+          "contribution": 13.8
+        },
+        "freshness": {
+          "days_since_first_seen": 47,
+          "norm": 0.4,
+          "weight": 0.15,
+          "contribution": 6.0
+        },
+        "source": {
+          "value": [
+            "daily",
+            "lang:typescript"
+          ],
+          "weight": 0.1,
+          "norm": 1.0,
+          "contribution": 10.0
+        }
+      },
+      "adjusted_score": 66.61,
+      "penalties": {
+        "language": 3.0,
+        "repeat": 12.0
+      },
+      "sources": [
+        "daily",
+        "lang:typescript"
+      ],
+      "source_ranks": {
+        "daily": 11,
+        "lang:typescript": 3
+      },
+      "best_rank": 3,
+      "first_seen": "2026-11-04",
+      "days_since_first_seen": 47,
+      "trending_streak_days": 1,
+      "recently_reported": true,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    },
+    {
+      "rank": 10,
+      "full_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": 25070,
+      "stars_today": 202,
+      "stars_this_week": null,
+      "stars_today_source": "trending",
+      "velocity_value": 202.0,
+      "forks": 2460,
+      "language": "C",
+      "topics": [],
+      "created_at": "2026-05-06T17:17:05Z",
+      "pushed_at": "2026-12-19T11:08:59Z",
+      "license": "MIT",
+      "archived": false,
+      "open_issues": 962,
+      "has_manifest": true,
+      "manifests_found": [
+        "Makefile"
+      ],
+      "has_release": false,
+      "latest_release_at": null,
+      "markup_ratio": 0.0,
+      "group": "ai",
+      "category": "llm-infra",
+      "software_score": 0.6,
+      "software_status": "keep",
+      "trend_score": 80.14,
+      "score_breakdown": {
+        "velocity": {
+          "value": 202.0,
+          "source": "trending",
+          "norm": 0.6636,
+          "weight": 0.4,
+          "contribution": 26.54
+        },
+        "scale": {
+          "value": 25070,
+          "norm": 0.8299,
+          "weight": 0.2,
+          "contribution": 16.6
+        },
+        "rank": {
+          "value": 6,
+          "norm": 0.8,
+          "weight": 0.15,
+          "contribution": 12.0
+        },
+        "freshness": {
+          "days_since_first_seen": 1,
+          "norm": 1.0,
+          "weight": 0.15,
+          "contribution": 15.0
+        },
+        "source": {
+          "value": [
+            "daily"
+          ],
+          "weight": 0.1,
+          "norm": 1.0,
+          "contribution": 10.0
+        }
+      },
+      "adjusted_score": 66.14,
+      "penalties": {
+        "group": 14.0
+      },
+      "sources": [
+        "daily"
+      ],
+      "source_ranks": {
+        "daily": 6
+      },
+      "best_rank": 6,
+      "first_seen": "2026-12-20",
+      "days_since_first_seen": 1,
+      "trending_streak_days": 1,
+      "recently_reported": false,
+      "injection_suspected": false,
+      "tags": [],
+      "ai": {
+        "summary": "",
+        "what_it_is": "",
+        "why_worth_attention": "",
+        "use_case": "",
+        "target_user": "",
+        "unavailable": true
+      },
+      "errors": []
+    }
+  ],
+  "candidates": [
+    {
+      "full_name": "google/GNM",
+      "stars": 4361,
+      "stars_today": 1240,
+      "stars_this_week": null,
+      "forks": 391,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 89.32,
+      "best_rank": 1,
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "HiveForensics-AI/knolo-core",
+      "stars": 858,
+      "stars_today": 327,
+      "stars_this_week": null,
+      "forks": 330,
+      "language": "JavaScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 74.01,
+      "best_rank": 1,
+      "sources": [
+        "daily",
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "stars": 7011,
+      "stars_today": 1369,
+      "stars_this_week": 4287,
+      "forks": 461,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.45,
+      "trend_score": 84.59,
+      "best_rank": 1,
+      "sources": [
+        "daily",
+        "lang:typescript",
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "1jehuang/jcode",
+      "stars": 23094,
+      "stars_today": 180,
+      "stars_this_week": null,
+      "forks": 2731,
+      "language": "Rust",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 73.43,
+      "best_rank": 1,
+      "sources": [
+        "daily",
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "stars": 21156,
+      "stars_today": null,
+      "stars_this_week": 9491,
+      "forks": 3558,
+      "language": "Python",
+      "group": "security",
+      "category": "security",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 75.91,
+      "best_rank": 1,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "google-gemini/gemini-api-cli",
+      "stars": 5533,
+      "stars_today": 120,
+      "stars_this_week": null,
+      "forks": 399,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 67.58,
+      "best_rank": 1,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "HMCL-dev/HMCL",
+      "stars": 11265,
+      "stars_today": 15,
+      "stars_this_week": null,
+      "forks": 1307,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 58.64,
+      "best_rank": 1,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "ag-ui-protocol/ag-ui",
+      "stars": 23384,
+      "stars_today": 57,
+      "stars_this_week": null,
+      "forks": 2067,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 67.17,
+      "best_rank": 2,
+      "sources": [
+        "daily",
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "stars": 52832,
+      "stars_today": 613,
+      "stars_this_week": null,
+      "forks": 7648,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 80.29,
+      "best_rank": 2,
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "fastrepl/anarlog",
+      "stars": 11833,
+      "stars_today": 533,
+      "stars_this_week": null,
+      "forks": 942,
+      "language": "Rust",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 77.14,
+      "best_rank": 2,
+      "sources": [
+        "daily",
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "openai/plugins",
+      "stars": 12453,
+      "stars_today": null,
+      "stars_this_week": 3746,
+      "forks": 1460,
+      "language": "JavaScript",
+      "group": "other",
+      "category": "other",
+      "software_status": "drop",
+      "software_score": 0.2,
+      "trend_score": 0.0,
+      "best_rank": 2,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": [
+        "software_score 0.20 < 0.30"
+      ]
+    },
+    {
+      "full_name": "maillab/cloud-mail",
+      "stars": 17130,
+      "stars_today": 35,
+      "stars_this_week": null,
+      "forks": 25338,
+      "language": "JavaScript",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 0.45,
+      "trend_score": 62.78,
+      "best_rank": 2,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "MHSanaei/3x-ui",
+      "stars": 51962,
+      "stars_today": 66,
+      "stars_this_week": null,
+      "forks": 13130,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 67.7,
+      "best_rank": 2,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "unitycatalog/unitycatalog",
+      "stars": 4322,
+      "stars_today": 100,
+      "stars_this_week": null,
+      "forks": 786,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 68.67,
+      "best_rank": 2,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "google-research/harness2",
+      "stars": 30990,
+      "stars_today": 352,
+      "stars_this_week": null,
+      "forks": 3080,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.55,
+      "trend_score": 76.05,
+      "best_rank": 3,
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "immich-app/immich",
+      "stars": 123014,
+      "stars_today": 682,
+      "stars_this_week": null,
+      "forks": 7982,
+      "language": "TypeScript",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 81.61,
+      "best_rank": 3,
+      "sources": [
+        "daily",
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "stars": 74470,
+      "stars_today": null,
+      "stars_this_week": 4495,
+      "forks": 7213,
+      "language": "HTML",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "gray",
+      "software_score": 0.4,
+      "trend_score": 74.68,
+      "best_rank": 3,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": [
+        "HTML 占比 91% 且无清单/发布，扣 0.15",
+        "software_score 0.40 落在灰区（0.30-0.45）"
+      ]
+    },
+    {
+      "full_name": "Javis603/token-monitor",
+      "stars": 4804,
+      "stars_today": 39,
+      "stars_this_week": null,
+      "forks": 456,
+      "language": "JavaScript",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 69.62,
+      "best_rank": 3,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "meshery/meshery",
+      "stars": 12596,
+      "stars_today": 20,
+      "stars_this_week": null,
+      "forks": 4580,
+      "language": "Go",
+      "group": "infrastructure",
+      "category": "devops-cloud",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 58.98,
+      "best_rank": 3,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "ardia-browser/ardia",
+      "stars": 5135,
+      "stars_today": 174,
+      "stars_this_week": null,
+      "forks": 666,
+      "language": "Rust",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 68.1,
+      "best_rank": 3,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "opendataloader-project/opendataloader-pdf",
+      "stars": 30710,
+      "stars_today": 98,
+      "stars_this_week": null,
+      "forks": 2929,
+      "language": "Java",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 68.19,
+      "best_rank": 3,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "SnailSploit/Claude-Red",
+      "stars": 13005,
+      "stars_today": 188,
+      "stars_this_week": null,
+      "forks": 1844,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "gray",
+      "software_score": 0.4,
+      "trend_score": 70.91,
+      "best_rank": 4,
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "reasons": [
+        "software_score 0.40 落在灰区（0.30-0.45）"
+      ]
+    },
+    {
+      "full_name": "openhackai/OpenHack",
+      "stars": 3021,
+      "stars_today": 511,
+      "stars_this_week": null,
+      "forks": 549,
+      "language": "TypeScript",
+      "group": "security",
+      "category": "security",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 82.5,
+      "best_rank": 4,
+      "sources": [
+        "daily",
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "stars": 21352,
+      "stars_today": null,
+      "stars_this_week": 10070,
+      "forks": 2145,
+      "language": "TypeScript",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 76.57,
+      "best_rank": 4,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "twbs/bootstrap",
+      "stars": 175218,
+      "stars_today": 13,
+      "stars_this_week": null,
+      "forks": 78682,
+      "language": "JavaScript",
+      "group": "web",
+      "category": "web-frontend",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 69.67,
+      "best_rank": 4,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Armur-Ai/Pentest-Swarm-AI",
+      "stars": 3769,
+      "stars_today": 22,
+      "stars_this_week": null,
+      "forks": 745,
+      "language": "Go",
+      "group": "security",
+      "category": "security",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 56.86,
+      "best_rank": 4,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "oven-sh/bun",
+      "stars": 97470,
+      "stars_today": 59,
+      "stars_this_week": null,
+      "forks": 5259,
+      "language": "Rust",
+      "group": "web",
+      "category": "web-frontend",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 66.98,
+      "best_rank": 4,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "yuliskov/SmartTube",
+      "stars": 37404,
+      "stars_today": 40,
+      "stars_this_week": null,
+      "forks": 2442,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 63.51,
+      "best_rank": 4,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "stars": 131600,
+      "stars_today": 659,
+      "stars_this_week": null,
+      "forks": 14819,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-app",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 80.35,
+      "best_rank": 5,
+      "sources": [
+        "daily",
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Ray-lea/Argus",
+      "stars": 29329,
+      "stars_today": null,
+      "stars_this_week": 11319,
+      "forks": 975,
+      "language": "Rust",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 79.37,
+      "best_rank": 5,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "tashfeenahmed/freellmapi",
+      "stars": 67543,
+      "stars_today": 337,
+      "stars_this_week": null,
+      "forks": 10262,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 74.41,
+      "best_rank": 5,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "stars": 325803,
+      "stars_today": 630,
+      "stars_this_week": null,
+      "forks": 47618,
+      "language": "JavaScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 79.31,
+      "best_rank": 5,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "zzet/gortex",
+      "stars": 2992,
+      "stars_today": 13,
+      "stars_this_week": null,
+      "forks": 357,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-coding",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 53.4,
+      "best_rank": 5,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "cube-js/cube",
+      "stars": 21687,
+      "stars_today": 64,
+      "stars_this_week": null,
+      "forks": 2263,
+      "language": "Rust",
+      "group": "data",
+      "category": "database",
+      "software_status": "keep",
+      "software_score": 0.9,
+      "trend_score": 64.31,
+      "best_rank": 5,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "tlaplus/tlaplus",
+      "stars": 3478,
+      "stars_today": 15,
+      "stars_this_week": null,
+      "forks": 312,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 63.31,
+      "best_rank": 5,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "antirez/ds4",
+      "stars": 25070,
+      "stars_today": 202,
+      "stars_this_week": null,
+      "forks": 2460,
+      "language": "C",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 0.6,
+      "trend_score": 80.14,
+      "best_rank": 6,
+      "sources": [
+        "daily"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "NVIDIA/physicsnemo",
+      "stars": 4329,
+      "stars_today": 325,
+      "stars_this_week": null,
+      "forks": 921,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 72.13,
+      "best_rank": 6,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "AienTech/dossier",
+      "stars": 6233,
+      "stars_today": 51,
+      "stars_this_week": null,
+      "forks": 1231,
+      "language": "TypeScript",
+      "group": "data",
+      "category": "database",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 60.56,
+      "best_rank": 6,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "node-red/node-red",
+      "stars": 24001,
+      "stars_today": 8,
+      "stars_this_week": null,
+      "forks": 4009,
+      "language": "JavaScript",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 54.0,
+      "best_rank": 6,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "aldinokemal/go-whatsapp-web-multidevice",
+      "stars": 5301,
+      "stars_today": 17,
+      "stars_this_week": null,
+      "forks": 1297,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.45,
+      "trend_score": 54.99,
+      "best_rank": 6,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "PrimeIntellect-ai/prime-agent",
+      "stars": 23249,
+      "stars_today": 42,
+      "stars_this_week": null,
+      "forks": 2548,
+      "language": "Rust",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 61.76,
+      "best_rank": 6,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "TheAlgorithms/Java",
+      "stars": 67618,
+      "stars_today": 23,
+      "stars_this_week": null,
+      "forks": 21596,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.6,
+      "trend_score": 60.6,
+      "best_rank": 6,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "stars": 43272,
+      "stars_today": null,
+      "stars_this_week": 4725,
+      "forks": 2849,
+      "language": "JavaScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 71.14,
+      "best_rank": 7,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "stars": 6456,
+      "stars_today": 277,
+      "stars_this_week": null,
+      "forks": 664,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 77.39,
+      "best_rank": 7,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "pascalorg/editor",
+      "stars": 26518,
+      "stars_today": 36,
+      "stars_this_week": null,
+      "forks": 3318,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 69.63,
+      "best_rank": 7,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "aston314/hongguo-tv-releases",
+      "stars": 2186,
+      "stars_today": 21,
+      "stars_this_week": null,
+      "forks": 151,
+      "language": "JavaScript",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "gray",
+      "software_score": 0.35,
+      "trend_score": 62.94,
+      "best_rank": 7,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": [
+        "software_score 0.35 落在灰区（0.30-0.45）"
+      ]
+    },
+    {
+      "full_name": "betterleaks/betterleaks",
+      "stars": 3616,
+      "stars_today": 40,
+      "stars_this_week": null,
+      "forks": 276,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 57.88,
+      "best_rank": 7,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "shadijhade/glint",
+      "stars": 409,
+      "stars_today": 74,
+      "stars_this_week": null,
+      "forks": 33,
+      "language": "Rust",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 66.32,
+      "best_rank": 7,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "yashoncode/meetube",
+      "stars": 719,
+      "stars_today": 43,
+      "stars_this_week": null,
+      "forks": 71,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 58.58,
+      "best_rank": 7,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "abhinavxd/libredesk",
+      "stars": 5611,
+      "stars_today": null,
+      "stars_this_week": 1662,
+      "forks": 518,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 66.42,
+      "best_rank": 8,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "livekit/agents",
+      "stars": 15896,
+      "stars_today": 81,
+      "stars_this_week": null,
+      "forks": 4393,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 72.17,
+      "best_rank": 8,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "RocketChat/Rocket.Chat",
+      "stars": 46690,
+      "stars_today": 14,
+      "stars_this_week": null,
+      "forks": 14312,
+      "language": "TypeScript",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 56.45,
+      "best_rank": 8,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "helloyanis/age-verification-bypass",
+      "stars": 1830,
+      "stars_today": 27,
+      "stars_this_week": null,
+      "forks": 62,
+      "language": "JavaScript",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.45,
+      "trend_score": 63.26,
+      "best_rank": 8,
+      "sources": [
+        "lang:javascript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "dagucloud/dagu",
+      "stars": 4875,
+      "stars_today": 10,
+      "stars_this_week": null,
+      "forks": 486,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 51.19,
+      "best_rank": 8,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "DayuanJiang/PecoFence",
+      "stars": 1685,
+      "stars_today": 103,
+      "stars_this_week": null,
+      "forks": 114,
+      "language": "Rust",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 69.68,
+      "best_rank": 8,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "FCL-Team/FoldCraftLauncher",
+      "stars": 5423,
+      "stars_today": 7,
+      "stars_this_week": null,
+      "forks": 416,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 49.78,
+      "best_rank": 8,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "stars": 7458,
+      "stars_today": 564,
+      "stars_this_week": 2090,
+      "forks": 739,
+      "language": "Python",
+      "group": "other",
+      "category": "other",
+      "software_status": "drop",
+      "software_score": 0.0,
+      "trend_score": 0.0,
+      "best_rank": 9,
+      "sources": [
+        "lang:python",
+        "weekly"
+      ],
+      "reasons": [
+        "弱信号合计 2 个: 名称含「skills」; topics 含「skills」"
+      ]
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "stars": 41062,
+      "stars_today": 659,
+      "stars_this_week": null,
+      "forks": 6622,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 74.54,
+      "best_rank": 9,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "CodebuffAI/freebuff",
+      "stars": 14978,
+      "stars_today": 45,
+      "stars_this_week": null,
+      "forks": 1643,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 59.58,
+      "best_rank": 9,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "strelov1/freehire",
+      "stars": 4074,
+      "stars_today": 12,
+      "stars_this_week": null,
+      "forks": 436,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 51.13,
+      "best_rank": 9,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "degenview/degenview",
+      "stars": 614,
+      "stars_today": 38,
+      "stars_this_week": null,
+      "forks": 146,
+      "language": "Rust",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 56.52,
+      "best_rank": 9,
+      "sources": [
+        "lang:rust"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "appdevforall/CodeOnTheGo",
+      "stars": 778,
+      "stars_today": 7,
+      "stars_this_week": null,
+      "forks": 177,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 46.0,
+      "best_rank": 9,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "stars": 23425,
+      "stars_today": null,
+      "stars_this_week": 4510,
+      "forks": 1973,
+      "language": "Rust",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 69.62,
+      "best_rank": 10,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "pytest-dev/pytest",
+      "stars": 14958,
+      "stars_today": 28,
+      "stars_this_week": null,
+      "forks": 3912,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 65.67,
+      "best_rank": 10,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "angular/angular",
+      "stars": 101613,
+      "stars_today": 6,
+      "stars_this_week": null,
+      "forks": 27487,
+      "language": "TypeScript",
+      "group": "web",
+      "category": "web-frontend",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 52.71,
+      "best_rank": 10,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "cockroachdb/cockroach",
+      "stars": 32692,
+      "stars_today": 9,
+      "stars_this_week": null,
+      "forks": 4201,
+      "language": "Go",
+      "group": "data",
+      "category": "database",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 52.64,
+      "best_rank": 10,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "RikkaApps/Shizuku-API",
+      "stars": 2975,
+      "stars_today": 6,
+      "stars_this_week": null,
+      "forks": 1427,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.95,
+      "trend_score": 46.93,
+      "best_rank": 10,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "stars": 274905,
+      "stars_today": null,
+      "stars_this_week": 3706,
+      "forks": 62845,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.9,
+      "trend_score": 70.41,
+      "best_rank": 11,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "cline/cline",
+      "stars": 72265,
+      "stars_today": 28,
+      "stars_this_week": null,
+      "forks": 8199,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 58.65,
+      "best_rank": 11,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "NoFxAiOS/nofx",
+      "stars": 13455,
+      "stars_today": 6,
+      "stars_this_week": null,
+      "forks": 3084,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-app",
+      "software_status": "keep",
+      "software_score": 0.85,
+      "trend_score": 57.8,
+      "best_rank": 11,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "termux/termux-app",
+      "stars": 67536,
+      "stars_today": 92,
+      "stars_this_week": null,
+      "forks": 8794,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 0.9,
+      "trend_score": 64.37,
+      "best_rank": 11,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "langbot-app/LangBot",
+      "stars": 26341,
+      "stars_today": null,
+      "stars_this_week": 1952,
+      "forks": 2463,
+      "language": "Python",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 65.54,
+      "best_rank": 12,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "0x4m4/hexstrike-ai",
+      "stars": 16159,
+      "stars_today": 636,
+      "stars_this_week": null,
+      "forks": 3313,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.8,
+      "trend_score": 74.03,
+      "best_rank": 12,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "thedotmack/claude-mem",
+      "stars": 123624,
+      "stars_today": 144,
+      "stars_this_week": null,
+      "forks": 10891,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 66.97,
+      "best_rank": 12,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Silo-Server/silo-server",
+      "stars": 1487,
+      "stars_today": 17,
+      "stars_this_week": null,
+      "forks": 148,
+      "language": "Go",
+      "group": "data",
+      "category": "database",
+      "software_status": "keep",
+      "software_score": 0.85,
+      "trend_score": 58.31,
+      "best_rank": 12,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Anuken/Mindustry",
+      "stars": 30195,
+      "stars_today": 17,
+      "stars_this_week": null,
+      "forks": 3878,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.95,
+      "trend_score": 54.24,
+      "best_rank": 12,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "stars": 956,
+      "stars_today": 42,
+      "stars_this_week": null,
+      "forks": 178,
+      "language": "Assembly",
+      "group": "systems",
+      "category": "systems-lang",
+      "software_status": "gray",
+      "software_score": 0.35,
+      "trend_score": 62.84,
+      "best_rank": 13,
+      "sources": [
+        "daily"
+      ],
+      "reasons": [
+        "software_score 0.35 落在灰区（0.30-0.45）"
+      ]
+    },
+    {
+      "full_name": "shiyu-coder/Kronos",
+      "stars": 50399,
+      "stars_today": null,
+      "stars_this_week": 1507,
+      "forks": 8271,
+      "language": "Python",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.55,
+      "trend_score": 60.85,
+      "best_rank": 13,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "mistralai/mistral-vibe",
+      "stars": 5685,
+      "stars_today": 10,
+      "stars_this_week": null,
+      "forks": 857,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 57.45,
+      "best_rank": 13,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "yikart/AiToEarn",
+      "stars": 30656,
+      "stars_today": 167,
+      "stars_this_week": null,
+      "forks": 5232,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.7,
+      "trend_score": 67.83,
+      "best_rank": 13,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "ollama/ollama",
+      "stars": 190882,
+      "stars_today": 140,
+      "stars_this_week": null,
+      "forks": 19749,
+      "language": "Go",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 66.95,
+      "best_rank": 13,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "PojavLauncherTeam/PojavLauncher",
+      "stars": 9595,
+      "stars_today": 2,
+      "stars_this_week": null,
+      "forks": 2852,
+      "language": "Java",
+      "group": "other",
+      "category": "other",
+      "software_status": "drop",
+      "software_score": 0.0,
+      "trend_score": 0.0,
+      "best_rank": 13,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": [
+        "仓库已归档（archived）"
+      ]
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "stars": 353895,
+      "stars_today": null,
+      "stars_this_week": 7773,
+      "forks": 29990,
+      "language": "Shell",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 73.6,
+      "best_rank": 14,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Anil-matcha/open-skydive",
+      "stars": 4481,
+      "stars_today": 190,
+      "stars_this_week": null,
+      "forks": 728,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 70.72,
+      "best_rank": 14,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "assistant-ui/assistant-ui",
+      "stars": 13704,
+      "stars_today": 3,
+      "stars_this_week": null,
+      "forks": 1415,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-coding",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 44.23,
+      "best_rank": 14,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "milvus-io/milvus",
+      "stars": 46920,
+      "stars_today": 7,
+      "stars_this_week": null,
+      "forks": 4381,
+      "language": "Go",
+      "group": "ai",
+      "category": "llm-infra",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 49.71,
+      "best_rank": 14,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "apache/nullaway",
+      "stars": 4153,
+      "stars_today": 0,
+      "stars_this_week": null,
+      "forks": 395,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 44.35,
+      "best_rank": 14,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "stablyai/orca",
+      "stars": 199185,
+      "stars_today": null,
+      "stars_this_week": 19558,
+      "forks": 12895,
+      "language": "TypeScript",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 78.41,
+      "best_rank": 15,
+      "sources": [
+        "weekly"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "shy3130/tick-stock-panel",
+      "stars": 9238,
+      "stars_today": 69,
+      "stars_this_week": null,
+      "forks": 2269,
+      "language": "Python",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 57.29,
+      "best_rank": 15,
+      "sources": [
+        "lang:python"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "stars": 126901,
+      "stars_today": 102,
+      "stars_this_week": null,
+      "forks": 24214,
+      "language": "TypeScript",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 63.51,
+      "best_rank": 15,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "SagerNet/sing-box",
+      "stars": 41131,
+      "stars_today": 40,
+      "stars_this_week": null,
+      "forks": 5125,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 57.06,
+      "best_rank": 15,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "LawnchairLauncher/lawnchair",
+      "stars": 14237,
+      "stars_today": 5,
+      "stars_this_week": null,
+      "forks": 1934,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.9,
+      "trend_score": 45.72,
+      "best_rank": 15,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "adobe/react-spectrum",
+      "stars": 16163,
+      "stars_today": 11,
+      "stars_this_week": null,
+      "forks": 1701,
+      "language": "TypeScript",
+      "group": "other",
+      "category": "other",
+      "software_status": "drop",
+      "software_score": 0.0,
+      "trend_score": 0.0,
+      "best_rank": 16,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": [
+        "描述命中强排除规则: (?i)^\\s*(a\\s+|the\\s+)?(curated\\s+)?(list|collection)\\s+of\\b"
+      ]
+    },
+    {
+      "full_name": "micro-editor/micro",
+      "stars": 30136,
+      "stars_today": 3,
+      "stars_this_week": null,
+      "forks": 1426,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "cli",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 44.32,
+      "best_rank": 16,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "GTNewHorizons/GT5-Unofficial",
+      "stars": 192,
+      "stars_today": 0,
+      "stars_this_week": null,
+      "forks": 619,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 38.11,
+      "best_rank": 16,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "westpoint-io/mimik",
+      "stars": 2797,
+      "stars_today": 98,
+      "stars_this_week": null,
+      "forks": 291,
+      "language": "TypeScript",
+      "group": "other",
+      "category": "other",
+      "software_status": "drop",
+      "software_score": 0.0,
+      "trend_score": 0.0,
+      "best_rank": 17,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": [
+        "topics 命中排除列表: documentation, tutorial"
+      ]
+    },
+    {
+      "full_name": "qier222/YesPlayMusic",
+      "stars": 34124,
+      "stars_today": 19,
+      "stars_this_week": null,
+      "forks": 4686,
+      "language": "Go",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.45,
+      "trend_score": 60.97,
+      "best_rank": 17,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "jenkinsci/jenkins",
+      "stars": 26862,
+      "stars_today": 2,
+      "stars_this_week": null,
+      "forks": 9880,
+      "language": "Java",
+      "group": "infrastructure",
+      "category": "devops-cloud",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 42.1,
+      "best_rank": 17,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "flowsint/flowsint",
+      "stars": 10417,
+      "stars_today": 13,
+      "stars_this_week": null,
+      "forks": 1291,
+      "language": "TypeScript",
+      "group": "dev-tools",
+      "category": "framework",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 56.64,
+      "best_rank": 18,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Azure/AgentBaker",
+      "stars": 165,
+      "stars_today": 0,
+      "stars_this_week": null,
+      "forks": 285,
+      "language": "Go",
+      "group": "infrastructure",
+      "category": "devops-cloud",
+      "software_status": "keep",
+      "software_score": 1.0,
+      "trend_score": 36.67,
+      "best_rank": 18,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "elastic/elasticsearch",
+      "stars": 79627,
+      "stars_today": 15,
+      "stars_this_week": null,
+      "forks": 26143,
+      "language": "Java",
+      "group": "dev-tools",
+      "category": "library-sdk",
+      "software_status": "keep",
+      "software_score": 0.65,
+      "trend_score": 51.64,
+      "best_rank": 18,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "supermemoryai/supermemory",
+      "stars": 32269,
+      "stars_today": 11,
+      "stars_this_week": null,
+      "forks": 2841,
+      "language": "TypeScript",
+      "group": "data",
+      "category": "database",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 57.13,
+      "best_rank": 19,
+      "sources": [
+        "lang:typescript"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "navidrome/navidrome",
+      "stars": 25446,
+      "stars_today": 20,
+      "stars_this_week": null,
+      "forks": 1912,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 50.53,
+      "best_rank": 19,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "moonlight-stream/moonlight-android",
+      "stars": 7869,
+      "stars_today": 11,
+      "stars_this_week": null,
+      "forks": 2024,
+      "language": "Java",
+      "group": "mobile-desktop",
+      "category": "mobile-desktop",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 45.81,
+      "best_rank": 19,
+      "sources": [
+        "lang:java"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "Azure/azure-dev",
+      "stars": 580,
+      "stars_today": 0,
+      "stars_this_week": null,
+      "forks": 404,
+      "language": "Go",
+      "group": "ai",
+      "category": "ai-agent",
+      "software_status": "keep",
+      "software_score": 0.7,
+      "trend_score": 37.53,
+      "best_rank": 20,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "gohugoio/hugo",
+      "stars": 90789,
+      "stars_today": 11,
+      "stars_this_week": null,
+      "forks": 8537,
+      "language": "Go",
+      "group": "web",
+      "category": "web-frontend",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 48.62,
+      "best_rank": 21,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    },
+    {
+      "full_name": "erigontech/erigon",
+      "stars": 3631,
+      "stars_today": 3,
+      "stars_this_week": null,
+      "forks": 1611,
+      "language": "Go",
+      "group": "dev-tools",
+      "category": "devtool",
+      "software_status": "keep",
+      "software_score": 0.75,
+      "trend_score": 37.26,
+      "best_rank": 22,
+      "sources": [
+        "lang:go"
+      ],
+      "reasons": []
+    }
+  ]
+}
